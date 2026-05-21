@@ -1,0 +1,10 @@
+/target/
+/allure-results/
+/allure-report/
+/test-output/
+/screenshots/
+/videos/
+/logs/
+/.idea/
+*.iml
+/.DS_Store

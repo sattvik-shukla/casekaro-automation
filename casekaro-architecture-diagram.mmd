@@ -1,0 +1,24 @@
+flowchart TD
+    A["Evaluator / Maven Command"] --> B["TestNG + Cucumber Runner"]
+    B --> C["Feature File<br/>shopping.feature"]
+    B --> D["Hooks<br/>Before / After / Evidence"]
+    C --> E["Step Definitions<br/>ShoppingSteps.java"]
+    E --> F["Page Objects"]
+    F --> F1["HomePage"]
+    F --> F2["MobileCoversPage"]
+    F --> F3["ProductDetailPage"]
+    F --> F4["CartPage"]
+    E --> G["Utilities"]
+    G --> G1["ConfigManager"]
+    G --> G2["PlaywrightManager"]
+    G --> G3["ConsoleTablePrinter"]
+    D --> G2
+    F --> G2
+    G2 --> H["Playwright Browser Session"]
+    H --> I["Casekaro Website"]
+    D --> J["Artifacts"]
+    J --> J1["Surefire Reports"]
+    J --> J2["Screenshots on Failure"]
+    J --> J3["Allure Results"]
+    J --> J4["Execution Logs / Videos"]
+    K["GitHub Actions CI"] --> B
